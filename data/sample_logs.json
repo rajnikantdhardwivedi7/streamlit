@@ -1,0 +1,107 @@
+[
+  {
+    "timestamp": "2024-01-15T10:30:45Z",
+    "severity": "ERROR",
+    "message": "ModuleNotFoundError: No module named 'requests' - Failed to import required dependency",
+    "source": "pipeline",
+    "category": "dependency_error"
+  },
+  {
+    "timestamp": "2024-01-15T10:32:12Z",
+    "severity": "ERROR", 
+    "message": "Connection timeout after 30 seconds - Unable to connect to database server",
+    "source": "build",
+    "category": "timeout"
+  },
+  {
+    "timestamp": "2024-01-15T10:35:22Z",
+    "severity": "ERROR",
+    "message": "SyntaxError: invalid syntax at line 45 - Missing colon after if statement",
+    "source": "deploy",
+    "category": "syntax_bug"
+  },
+  {
+    "timestamp": "2024-01-15T10:38:15Z",
+    "severity": "ERROR",
+    "message": "ConfigurationError: Invalid API key format in config.yaml - Expected 32 character string",
+    "source": "config",
+    "category": "config_issue"
+  },
+  {
+    "timestamp": "2024-01-15T10:40:33Z",
+    "severity": "ERROR",
+    "message": "Infrastructure failure: Kubernetes pod crashed due to memory limit exceeded",
+    "source": "k8s",
+    "category": "infra_failure"
+  },
+  {
+    "timestamp": "2024-01-15T11:15:20Z",
+    "severity": "ERROR",
+    "message": "ImportError: cannot import name 'DataFrame' from 'pandas' - Version mismatch",
+    "source": "pipeline",
+    "category": "dependency_error"
+  },
+  {
+    "timestamp": "2024-01-15T11:18:45Z",
+    "severity": "ERROR",
+    "message": "Request timeout: API call to external service failed after 60 seconds",
+    "source": "api",
+    "category": "timeout"
+  },
+  {
+    "timestamp": "2024-01-15T11:22:10Z",
+    "severity": "ERROR",
+    "message": "IndentationError: unexpected indent at line 78 - Inconsistent spacing",
+    "source": "code",
+    "category": "syntax_bug"
+  },
+  {
+    "timestamp": "2024-01-15T11:25:30Z",
+    "severity": "ERROR",
+    "message": "Environment variable 'DB_HOST' not set - Required for database connection",
+    "source": "config",
+    "category": "config_issue"
+  },
+  {
+    "timestamp": "2024-01-15T11:28:55Z",
+    "severity": "ERROR",
+    "message": "Node failure: Disk space exhausted on worker node - Cannot write temporary files",
+    "source": "infra",
+    "category": "infra_failure"
+  },
+  {
+    "timestamp": "2024-01-15T12:05:12Z",
+    "severity": "ERROR",
+    "message": "PackageNotFoundError: 'tensorflow' package not found in requirements.txt",
+    "source": "build",
+    "category": "dependency_error"
+  },
+  {
+    "timestamp": "2024-01-15T12:08:33Z",
+    "severity": "ERROR",
+    "message": "TimeoutError: Database query exceeded 120 second limit",
+    "source": "database",
+    "category": "timeout"
+  },
+  {
+    "timestamp": "2024-01-15T12:12:18Z",
+    "severity": "ERROR",
+    "message": "NameError: name 'undefined_variable' is not defined - Variable used before declaration",
+    "source": "runtime",
+    "category": "syntax_bug"
+  },
+  {
+    "timestamp": "2024-01-15T12:15:42Z",
+    "severity": "ERROR",
+    "message": "Invalid configuration: Missing 'port' field in database connection settings",
+    "source": "config",
+    "category": "config_issue"
+  },
+  {
+    "timestamp": "2024-01-15T12:18:25Z",
+    "severity": "ERROR",
+    "message": "Container runtime error: Docker daemon not responding - Service unavailable",
+    "source": "container",
+    "category": "infra_failure"
+  }
+]
